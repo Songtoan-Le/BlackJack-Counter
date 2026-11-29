@@ -28,7 +28,13 @@ Another challenge is understanding the Hi-Lo system and when to perform calculat
 
 ## Program Demonstration
 
+<img width="380" height="133" alt="BJ Card Visual + Correct" src="https://github.com/user-attachments/assets/90763610-cbb4-4d3f-a4ee-057f0928ce72" />
 
+This screenshot demonstrates the program providing positive feedback when the user enters the correct running count. It also shows the program randomly generating two cards for the player and two cards for the dealer in the next round.
+
+<img width="247" height="149" alt="BJ Wrong Count" src="https://github.com/user-attachments/assets/516455fc-672b-473e-b6a2-3044a1158678" />
+
+This screenshot demonstrates how the program handles an incorrect running count by displaying "Wrong Count!" and revealing the actual running count. The user can then decide whether to continue playing.
 
 ### Running Count Simulation
 
