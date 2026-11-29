@@ -28,7 +28,14 @@ Another challenge is understanding the Hi-Lo system and when to perform calculat
 
 ## Program Demonstration
 
+
+
 ### Running Count Simulation
 
 ### Hi- Lo Card Counting System
 
+| Card Values     | Count |
+|---------------- |-------|
+|2, 3, 4, 5, 6    | +1    |
+|7, 8, 9          | +0    |
+|10, J, Q, K, A   | -1    |
