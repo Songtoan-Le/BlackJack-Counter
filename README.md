@@ -36,7 +36,11 @@ This screenshot demonstrates the program providing positive feedback when the us
 
 This screenshot demonstrates how the program handles an incorrect running count by displaying "Wrong Count!" and revealing the actual running count. The user can then decide whether to continue playing.
 
-### Running Count Simulation
+## Video Demonstration
+
+This video demonstrates how my Blackjack Counter program works, including random card generation, the Hi-Lo card-counting system, and user feedback.
+
+[Watch Video Demonstration](https://www.youtube.com/watch?v=BlXaYdg2rsI)
 
 ### Hi- Lo Card Counting System
 
